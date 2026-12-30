@@ -1,0 +1,6 @@
+{
+  "name": "Jakarta Love Massage",
+  "description": "Jakarta Love Massage — 24-hour private outcall massage editorial & booking concierge in Jakarta for international and local guests. Body Massage, Lulur, Totok Wajah, Deep Tissue, Swedish, and Love Massage via WhatsApp 081401610376.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

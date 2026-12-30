@@ -31,16 +31,16 @@ jobs:
       - name: Install dependencies
         run: |
           if [ -f package-lock.json ]; then
-            npm ci
+            npm ci --legacy-peer-deps
           else
-            npm install --no-audit --no-fund
+            npm install --no-audit --no-fund --legacy-peer-deps
           fi
 
       - name: Typecheck
         run: npm run lint
 
       - name: Run unit tests
-        run: npx --yes tsx --test src/utils/*.test.ts
+        run: ./node_modules/.bin/tsx --test src/utils/*.test.ts
 
       - name: Configure base path for GitHub Pages
         run: |
